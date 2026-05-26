@@ -1,16 +1,18 @@
-//package com.example.metricfood.data
+package com.example.metricfood.data
 
-//import com.example.metricfood.model.Local
-//import io.github.jan.supabase.postgrest.postgrest
-//import kotlinx.coroutines.Dispatchers
-//import kotlinx.coroutines.withContext
+import com.example.metricfood.model.Local
+import kotlinx.coroutines.delay
 
-//class MetricFoodRepository {
-    //private val client = SupabaseConfig.client
+class MetricFoodRepository {
 
-    //suspend fun getLocales(): List<Local> {
-        //return withContext(Dispatchers.IO) {
-            //client.postgrest["locales"].select().decodeList<Local>()
-        //}
-    //}
-//}
+    // Esta es la función que el ViewModel está intentando llamar
+    suspend fun getLocales(): List<Local> {
+
+        delay(1000)
+
+        return listOf(
+            Local("1", "Under Pizza", "Pizzería", -33.0458, -71.6156),
+            Local("2", "Café del Poeta", "Cafetería", -33.0465, -71.6130)
+        )
+    }
+}

@@ -56,4 +56,20 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
+    dependencies {
+        // ... tus librerías de Compose anteriores ...
+
+        // Motor de mapas de código abierto (Osmdroid)
+        implementation("org.osmdroid:osmdroid-android:6.1.18")
+
+        // Proveedor oficial de ubicación y GPS de Android
+        implementation("com.google.android.gms:play-services-location:21.2.0")
+
+        // Librerías oficiales de Supabase (Base de datos y Autenticación)
+        implementation("io.github.jan-tennert.supabase:postgrest-kt:2.1.3")
+        implementation("io.github.jan-tennert.supabase:gotrue-kt:2.1.3")
+
+        // Motor de red (Ktor y OkHttp) necesario para que Supabase se conecte a internet
+        implementation("io.ktor:ktor-client-okhttp:2.3.8")
+    }
 }

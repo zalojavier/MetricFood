@@ -1,13 +1,10 @@
 package com.example.metricfood.model
 
-import kotlinx.serialization.Serializable
-
-@Serializable
+// Este es el "molde" de datos que el ViewModel está buscando
 data class Local(
-    val id: Int? = null,
-    val nombre: String,
-    val direccion: String,
-    val latitud: Double,
-    val longitud: Double,
-    val categoria: String
+    val id: String = "",
+    val nombre: String = "",
+    val categoria: String = "",
+    val latitud: Double = 0.0,
+    val longitud: Double = 0.0
 )
